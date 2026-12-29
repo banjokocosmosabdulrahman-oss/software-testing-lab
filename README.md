@@ -27,7 +27,7 @@ Software Testing and Quality Assurance (Python) lab work.
 9 | 20252045
 10 | 20252070
 ]
-**Lecturer:** [Dr.Alonge]
+**Lecturer:** [Dr.(Mrs).Alonge]
 
 ## Requirements
 
