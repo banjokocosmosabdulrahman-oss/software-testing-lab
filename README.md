@@ -3,7 +3,7 @@
 Software Testing and Quality Assurance (Python) lab work.
 
 **Course code:** [SEN 205]
-**Student:** [
+**Students:** [
 1 | Olayiwola
 2 | Utaave
 3 | Ismail
@@ -15,7 +15,7 @@ Software Testing and Quality Assurance (Python) lab work.
 9 | Akinyele
 10 | Martins
 ]
-**Matric number:** [
+**Matric numbers:** [
 1 | 20252078
 2 | 20252084
 3 | 20252065
